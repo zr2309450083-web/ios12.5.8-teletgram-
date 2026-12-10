@@ -1,0 +1,554 @@
+=== TGDIAG 0.1.2 start Thu Dec 10 19:47:04 CST 2026 ===
+--- uname
+Darwin iPhone 18.7.0 Darwin Kernel Version 18.7.0: Fri Aug 19 23:28:26 PDT 2022; root:xnu-4903.272.5~1/RELEASE_ARM64_T7000 iPhone7,2 arm Darwin
+--- package versions
+Package: com.staturnz.sonar
+Status: install ok installed
+Priority: optional
+--
+Package: local.antitgupdate.diagnostic
+Status: install ok installed
+Priority: optional
+--
+Package: local.antitgupdate.telegram-only
+Status: install ok installed
+Section: Tweaks
+--
+Package: local.telegram.logpermission
+Status: install ok installed
+Priority: optional
+--
+Package: local.telegram.runtimeprobe
+Status: install ok installed
+Priority: optional
+--
+Package: local.telegram.uiprobe
+Status: install ok installed
+Priority: optional
+--
+Package: local.telegram.updatefix.ios12
+Status: install ok installed
+Priority: optional
+--- safe mode markers
+absent /basebin/.safe_mode
+absent /var/mobile/.safe_mode
+--- tweak dirs
+total 372
+drwxr-xr-x  14 root   wheel    448 Dec 10 19:35 .
+drwxr-xr-x 146 root   wheel   4672 Dec 10 15:59 ..
+lrwxr-xr-x   1    503 staff     27 Jun 17  2018 Activator.dylib -> /usr/lib/libactivator.dylib
+-rw-r--r--   1 root   wheel    196 Jun 16  2020 Activator.plist
+-rw-r--r--   1 root   wheel  68080 Jan  1  1970 AntiTGUpdate.dylib
+-rw-r--r--   1 root   wheel    307 Jan  1  1970 AntiTGUpdate.plist
+lrwxr-xr-x   1 mobile staff     28 Nov  3  2015 Flipswitch.dylib -> /usr/lib/libflipswitch.dylib
+-rw-r--r--   1 mobile staff     93 Jun 16  2020 Flipswitch.plist
+-rwxr-xr-x   1 root   wheel 231392 Apr  5  2021 PreferenceLoader.dylib
+-rw-r--r--   1 root   wheel     93 Apr  5  2021 PreferenceLoader.plist
+lrwxr-xr-x   1 root   wheel     33 Jun 16 01:36 RocketBootstrap.dylib -> /usr/lib/librocketbootstrap.dylib
+-rw-r--r--   1 root   wheel     85 Jul  7 07:14 RocketBootstrap.plist
+-rw-r--r--   1 root   wheel  51296 Jan  1  1970 TelegramUIProbe.dylib
+-rw-r--r--   1 root   wheel    307 Jan  1  1970 TelegramUIProbe.plist
+total 372
+drwxr-xr-x  14 root   wheel    448 Dec 10 19:35 .
+drwxr-xr-x 146 root   wheel   4672 Dec 10 15:59 ..
+lrwxr-xr-x   1    503 staff     27 Jun 17  2018 Activator.dylib -> /usr/lib/libactivator.dylib
+-rw-r--r--   1 root   wheel    196 Jun 16  2020 Activator.plist
+-rw-r--r--   1 root   wheel  68080 Jan  1  1970 AntiTGUpdate.dylib
+-rw-r--r--   1 root   wheel    307 Jan  1  1970 AntiTGUpdate.plist
+lrwxr-xr-x   1 mobile staff     28 Nov  3  2015 Flipswitch.dylib -> /usr/lib/libflipswitch.dylib
+-rw-r--r--   1 mobile staff     93 Jun 16  2020 Flipswitch.plist
+-rwxr-xr-x   1 root   wheel 231392 Apr  5  2021 PreferenceLoader.dylib
+-rw-r--r--   1 root   wheel     93 Apr  5  2021 PreferenceLoader.plist
+lrwxr-xr-x   1 root   wheel     33 Jun 16 01:36 RocketBootstrap.dylib -> /usr/lib/librocketbootstrap.dylib
+-rw-r--r--   1 root   wheel     85 Jul  7 07:14 RocketBootstrap.plist
+-rw-r--r--   1 root   wheel  51296 Jan  1  1970 TelegramUIProbe.dylib
+-rw-r--r--   1 root   wheel    307 Jan  1  1970 TelegramUIProbe.plist
+--- all processes
+  PID USER           COMM
+    1 root           /sbin/launchd
+  217 root           /usr/libexec/UserEventAgent
+  218 mobile         /System/Library/PrivateFrameworks/AssistantServices.framework/assistantd
+  220 root           /usr/libexec/fseventsd
+  221 mobile         /usr/sbin/mediaserverd
+  223 mobile         /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+  225 mobile         /usr/libexec/routined
+  226 root           /usr/libexec/misd
+  227 root           /usr/libexec/configd
+  230 root           /System/Library/CoreServices/powerd.bundle/powerd
+  232 mobile         /usr/sbin/WirelessRadioManagerd
+  237 root           /usr/sbin/wifid
+  238 root           /usr/libexec/logd
+  244 mobile         /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/identityservicesd
+  246 root           /usr/sbin/syslogd
+  251 mobile         /usr/sbin/wirelessproxd
+  252 mobile         /usr/libexec/backboardd
+  254 mobile         /usr/libexec/sharingd
+  256 root           /usr/libexec/locationd
+  258 mobile         /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/imagent
+  259 root           /usr/libexec/assertiond
+  261 root           /usr/libexec/mobilewatchdog
+  262 root           /usr/libexec/lockdownd
+  263 mobile         /System/Library/PrivateFrameworks/AggregateDictionary.framework/Support/aggregated
+  266 mobile         /usr/libexec/ptpd
+  269 mobile         /usr/libexec/rapportd
+  271 mobile         /usr/sbin/bluetoothd
+  272 mobile         /usr/sbin/fairplayd.H2
+  273 _wireless      /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter
+  274 root           /usr/sbin/notifyd
+  275 root           /usr/sbin/cfprefsd
+  276 _distnote      /usr/sbin/distnoted
+  278 mobile         /usr/libexec/lsd
+  279 mobile         /usr/libexec/nfcd
+  281 _securityd     /usr/libexec/securityd
+  282 _mdnsresponder /usr/sbin/mDNSResponder
+  288 mobile         /usr/libexec/nsurlsessiond
+  293 mobile         /usr/libexec/dasd
+  294 mobile         /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  297 mobile         /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+  298 mobile         /usr/libexec/coreduetd
+  299 _securityd     /usr/libexec/trustd
+  301 mobile         /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+  303 _analyticsd    /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+  313 mobile         /System/Library/Frameworks/Accounts.framework/accountsd
+  314 root           /usr/sbin/filecoordinationd
+  315 root           /usr/libexec/biometrickitd
+  318 _networkd      /usr/libexec/symptomsd
+  329 mobile         /usr/libexec/duetexpertd
+  330 mobile         /System/Library/PrivateFrameworks/PassKitCore.framework/passd
+  334 mobile         /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+  340 mobile         /System/Library/PrivateFrameworks/iTunesStore.framework/Support/itunesstored
+  352 mobile         /System/Library/PrivateFrameworks/CloudDocsDaemon.framework/bird
+  355 mobile         /System/Library/PrivateFrameworks/Search.framework/searchd
+  357 mobile         /System/Library/PrivateFrameworks/CoreSuggestions.framework/suggestd
+  359 mobile         /System/Library/PrivateFrameworks/CoreAccessories.framework/Support/accessoryd
+  364 mobile         /System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/Helpers/ProtectedCloudKeySyncing
+  771 mobile         /System/Library/CoreServices/SafariSupport.bundle/SafariBookmarksSyncAgent
+  779 mobile         /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+  799 mobile         /usr/libexec/nsurlstoraged
+  814 mobile         /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstored
+  830 mobile         /System/Library/PrivateFrameworks/CloudPhotoLibrary.framework/Support/cloudphotod
+ 1631 mobile         /System/Library/CoreServices/SpringBoard.app/SpringBoard
+ 1643 mobile         /System/Library/TextInput/kbd
+ 1656 mobile         /usr/libexec/replayd
+ 1741 mobile         /System/Library/PrivateFrameworks/TCC.framework/tccd
+ 1769 root           /usr/libexec/nehelper
+ 1772 mobile         /System/Library/Frameworks/CoreServices.framework/XPCServices/lsdiconservice.xpc/lsdiconservice
+ 1840 mobile         /usr/libexec/adid
+ 1844 mobile         /System/Library/PrivateFrameworks/AuthKit.framework/akd
+ 1878 root           /System/Library/PrivateFrameworks/MobileContainerManager.framework/Support/containermanagerd
+ 1879 mobile         /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+ 1917 root           /usr/libexec/mobileassetd
+ 1923 mobile         /usr/libexec/rtcreportingd
+ 2052 mobile         /System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+ 2053 mobile         /Applications/Filza.app/Filza
+ 2054 _timed         /usr/libexec/timed
+ 2055 root           /usr/libexec/filza/FilzaHelper
+ 2056 mobile         /System/Library/PrivateFrameworks/Pasteboard.framework/Support/pasted
+ 2060 mobile         /System/Library/Frameworks/HealthKit.framework/healthd
+ 2061 _wireless      /System/Library/PrivateFrameworks/WirelessDiagnostics.framework/Support/awdd
+ 2062 mobile         /usr/libexec/dprivacyd
+ 2063 mobile         /System/Library/PrivateFrameworks/AssetCacheServices.framework/XPCServices/AssetCacheLocatorService.xpc/AssetCacheLocatorService
+ 2064 mobile         /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Support/photoanalysisd
+ 2065 mobile         /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+ 2066 mobile         /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+ 2067 mobile         /System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd
+ 2068 mobile         /System/Library/PrivateFrameworks/ManagedConfiguration.framework/Support/profiled
+ 2069 mobile         /usr/libexec/misagent
+ 2070 root           /usr/libexec/keybagd
+ 2071 mobile         /System/Library/PrivateFrameworks/CoreFollowUp.framework/followupd
+ 2072 mobile         /System/Library/Frameworks/Contacts.framework/Support/contactsd
+ 2073 mobile         /usr/libexec/MobileGestaltHelper
+ 2074 mobile         assetsd
+ 2075 root           /usr/libexec/OTATaskingAgent
+ 2077 mobile         /System/Library/PrivateFrameworks/RemoteManagement.framework/Daemons/remotemanagementd
+ 2078 mobile         /var/containers/Bundle/Application/F44E6BA4-F08F-446B-93C9-127D5E296C47/MobileMail.app/MobileMail
+ 2079 mobile         /usr/libexec/dmd
+ 2080 mobile         /System/Library/Frameworks/FileProvider.framework/Support/fileproviderd
+ 2081 root           /usr/libexec/pkd
+ 2082 mobile         /System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.MobileDocumentsFileProvider.appex/com.apple.CloudDocs.MobileDocumentsFileProvider
+ 2083 mobile         /System/Library/PrivateFrameworks/FamilyCircle.framework/familycircled
+ 2084 mobile         /System/Library/PrivateFrameworks/GeoServices.framework/geod
+ 2086 mobile         /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/IMDPersistenceAgent
+ 2089 mobile         /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+ 2090 mobile         /System/Library/PrivateFrameworks/UsageTracking.framework/UsageTrackingAgent
+ 2091 mobile         /System/Library/PrivateFrameworks/ContextKit.framework/XPCServices/ContextService.xpc/ContextService
+ 2093 root           /usr/libexec/mmaintenanced
+ 2100 root           (zsh)
+ 2117 root           /usr/libexec/amfid
+ 2118 mobile         /usr/libexec/networkserviceproxy
+ 2122 root           /System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd
+ 2130 root           (zsh)
+ 2146 mobile         /usr/libexec/fmfd
+ 2159 root           (zsh)
+ 2173 mobile         /var/containers/Bundle/Application/13D4CD33-059D-4493-B8F8-9DE8A47F0BF7/Telegram.app/Telegram
+ 2176 mobile         /usr/sbin/BTLEServer
+ 2193 root           /usr/libexec/filza/FilzaWebDAVServer
+ 2200 root           /bin/zsh
+ 2201 root           dpkg
+ 2211 root           /usr/bin/dash
+ 2220 root           ps
+TG_PID=
+--- app data containers
+total 0
+drwxr-xr-x 94 mobile mobile 3008 Dec 10 16:00 .
+drwxr-xr-x  8 root   mobile  256 Apr  3  2023 ..
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 00FD831C-99B7-4FF4-883B-00996C3E3849
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 023C3603-1A83-458D-98B1-A82F1ED196E0
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 0A9E2DED-586B-428A-B42E-94BA94060EA7
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 11B6245E-55CC-4F06-84E6-3BA4B55B91E9
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 121D1976-00C2-4891-9B7D-D52DFDD231CF
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 12357959-7A14-481D-914B-37DBBCBE91C2
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 21C24D6A-249E-42BF-885D-7A9D0D87B4AE
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 22CB087D-6133-441A-B301-B1E23C2CD7DE
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 23A439E6-A8E4-460A-A65F-61BF3B165C95
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 27D15D0B-2B48-4CFE-96DB-F4DF3BE66507
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 283C9756-41F3-4E43-B0CD-CF405F9C2FEE
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 2A214806-3F48-43EF-84A5-CA0EB2ADBB7A
+drwxr-xr-x  7 mobile mobile  224 Dec 10 16:00 2D72FA25-8C30-4016-A790-8409276C0B45
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 2EA4B6A6-0490-49C9-8228-C3229E0064A5
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 2F396EB9-8D97-4931-AE9E-E0D08D382CD7
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 2F674F20-9065-4F90-AA7E-19087BE92354
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 371BDD77-AE93-4C25-8776-5311C6040C38
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 3B6F634B-8862-4570-AE52-FC1C015F7EA9
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 4515E5FD-DEC8-42C8-9D0F-708844A3882F
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 488AF08E-26F1-4248-8E18-FE61D8A59361
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 48FEA921-5107-4DC0-A468-42800AE01417
+drwxr-xr-x  7 mobile mobile  224 Sep 25 17:17 53B71CD6-2085-4899-B546-A96AD35CBBAE
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 54062A9A-7BEB-4F63-B8B2-BD3E90BD35DB
+drwxr-xr-x  7 mobile mobile  224 Jul 31 18:30 55DA1C3C-3DDE-461D-AC41-BFFD69574A00
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 56082491-FD35-4ED5-BDD9-3EE953CEA2DA
+drwxr-xr-x  8 mobile mobile  256 Nov 16 17:39 584BB34C-1FEB-4E36-9383-84EE2DA6902B
+drwxr-xr-x  7 mobile mobile  224 Jul 22 17:41 5B6DB14F-B4EB-4FCD-9FCF-FB9DA9487867
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 6125A301-DA2F-428A-B6DF-3E53D5DE633B
+drwxr-xr-x  8 mobile mobile  256 Jul 22 17:04 63D93654-9DA0-4F63-9FB3-4E6CE2256203
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 63DBE6D5-3A50-48EB-84ED-487AE43ABD58
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 6F2C6F02-0B40-42D3-897C-6106CB767ABA
+drwxr-xr-x  8 mobile mobile  256 Jul 22 17:25 6F52BA00-1B1B-429B-AA35-C699AE9B843D
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 706426CA-4F2C-468E-89F7-19C9BF9A344F
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 72B1EDF3-1AD3-4014-BA14-C5CBA37FA9A3
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 73629985-B312-436F-B2B1-F746B64E39E6
+drwxr-xr-x  7 mobile mobile  224 Sep 29 21:42 73EDC415-D70E-4DD2-AAC1-34EB99F3C45D
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 7548C052-2ECB-47BF-9D18-BCD3605775C4
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 75720EB0-C0F6-49BC-A5A4-C30792548445
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 7AF3AA06-034C-4CBD-83F7-75BBDF0D61AB
+drwxr-xr-x  8 mobile mobile  256 Nov 16 16:57 7C603051-32E1-42C9-8DD6-18C1B6A90955
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 7E1324DB-42B0-4021-B052-05D79190E19D
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 805E4683-5473-447E-B023-0DAF86744AE7
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 81A29F02-0815-4E95-90A6-DC5D99CCE3CB
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 85826186-40E8-45AC-8121-1ABF1153F804
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 85A1A6B0-27F3-40D8-9ACA-5EAEAABBD45A
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 891C3CEC-8AB8-40FE-A6C9-F2C9DEEB65B0
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 8BE31761-5E18-4572-9F3C-CB4C80C726F3
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 92945214-CD78-4683-9A05-1D32218BE890
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 937DC5AD-942E-451E-8D1F-75AF6D2F3DC4
+drwxr-xr-x  8 mobile mobile  256 Jul 29 18:17 96A565A4-BB0F-45CA-8FD5-AB7058E1B794
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 97D9347E-954C-4130-B1BE-43837FF6C2B8
+drwxr-xr-x  8 mobile mobile  256 Jul 23 15:57 9806DC17-9091-42D0-9285-8998688C0783
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 9BD35669-F8A8-411C-A7B7-A38031644B13
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 9C17E7BF-F02D-4E2E-B06D-76165399CE77
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 9DB86258-02B9-43E1-A223-9C0966753EA0
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 A29905F4-3125-477D-AA1E-78FE8C670551
+drwxr-xr-x  9 mobile mobile  288 Dec 10 18:18 <OLD_CONTAINER>
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 A6B65CE2-4072-429D-83F2-4D79A776050C
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 AA931908-695C-431C-9671-E864573D6AC8
+drwxr-xr-x  7 mobile mobile  224 Sep 25 17:16 AB7ED46E-171C-4F93-A4D0-74AC9EE2BA28
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 B06810CE-195B-41AA-9EBD-B96507A136F4
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 B97F92A7-6CF7-4607-BA87-F895DA4CF9FA
+drwxr-xr-x  7 mobile mobile  224 Dec 10 14:50 BAB64CAC-35C9-4078-860A-C7BAC339892D
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 BBEF8738-632E-4342-B1F0-11293D4AF66D
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 BC983C3E-23D7-4CB3-A55C-821251323302
+drwxr-xr-x  7 mobile mobile  224 Dec 10 13:25 BECAF578-7EF3-4520-96BF-ACB5A5A3DC9E
+drwxr-xr-x  7 mobile mobile  224 May  6  2026 BEF9109F-6C89-4196-A556-C9D7FDFA2A1C
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 C56A1E80-E533-44CE-9D8C-366140F2102B
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 C634DCFC-DF94-41E4-B16F-A53BC158E8CD
+drwxr-xr-x  7 mobile mobile  224 Dec 10 13:59 C957E648-4D48-4A14-89F5-CA727B2F66DD
+drwxr-xr-x  7 mobile mobile  224 Dec 10 14:49 CD8B6EC3-971F-4730-B31E-DCF9AAC174A0
+drwxr-xr-x  7 mobile mobile  224 Jul 31 18:32 CD99691D-1339-44F8-A673-F28C4A94E05B
+drwxr-xr-x  7 mobile mobile  224 Dec 10 15:59 CED5E750-077F-4F94-80A0-3F5C68BD6560
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 CFC5DDD5-6EA8-40ED-A71B-93A4F684507B
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 D077555A-90CF-4DC5-A4A3-A6BF62F2921D
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 D1BDEEBB-A6FF-4671-8218-09D43620BCF6
+drwxr-xr-x  7 mobile mobile  224 Dec 10 13:29 D4720E23-5B69-4EC6-B8A6-83480E5F3AF3
+drwxr-xr-x  7 mobile mobile  224 Dec 10 13:29 D694C196-6AD1-44E5-AD4C-273BEDA4CA9F
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 D7C071B2-D375-4BDF-9519-B09A3A3C6B73
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 DB62CFC2-4151-41C9-B26B-C49D8CB7A629
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 DB8CEDB9-498B-4BFD-B325-BC41EF23F568
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 DE88E716-71CE-49E7-BE1F-E251C55AAD0F
+drwxr-xr-x  8 mobile mobile  256 May  8  2026 E6D351AC-BB47-47D2-9462-C82C5710CD79
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 E7B3B43D-3A5E-4930-8B49-0B9FBD6A7A2A
+drwxr-xr-x  7 mobile mobile  224 Dec 10 15:20 EA172C0A-4AA1-484B-925B-B81A48163A0C
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 EAA40DB7-8119-4E89-87AC-B9EDB2935FFF
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 EF59A43E-01D0-4EBB-A277-8DDA4F8E13BB
+drwxr-xr-x  8 mobile mobile  256 Jul 23 16:30 F57A42D5-FE40-426A-88CD-21021DCC7E7B
+drwxr-xr-x  7 mobile mobile  224 Dec 10 14:13 <TELEGRAM_DATA_CONTAINER>
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 F71F3546-BA0B-457C-B651-14DA8A03C555
+drwxr-xr-x  7 mobile mobile  224 Dec 10 13:59 FA9E12C4-7E2A-4710-9C39-8D07E2D78D78
+drwxr-xr-x  7 mobile mobile  224 Apr  3  2023 FED9ED08-4D5B-4E5D-9768-EB6D084E5DB9
+--- probe/fix logs under app containers
+FOUND /private/var/mobile/Containers/Data/Application/<OLD_CONTAINER>/Documents/TGUpdateFix-v1.log
+-rw-rw-rw- 1 mobile mobile 76 Dec 10 17:21 /private/var/mobile/Containers/Data/Application/<OLD_CONTAINER>/Documents/TGUpdateFix-v1.log
+DIAGNOSTIC_FILE_PRECREATED_BY_FILZA_USB; waiting for library runtime append
+FOUND /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER>/Documents/UIProbe.log
+-rw-r--r-- 1 mobile mobile 1278 Dec 10 19:35 /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER>/Documents/UIProbe.log
+pid=2173 CTOR_PROBE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> YNNNN
+pid=2173 WINDOW_DUMP windows=1 dump=1
+pid=2173 WINDOW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow level=0.0 hidden=0 alpha=1.00
+pid=2173 WINDOW_ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2173 KEY_WINDOW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2173 WINDOW_DUMP windows=1 dump=2
+pid=2173 WINDOW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow level=0.0 hidden=0 alpha=1.00
+pid=2173 WINDOW_ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2173 KEY_WINDOW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2173 WINDOW_DUMP windows=1 dump=3
+pid=2173 WINDOW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow level=0.0 hidden=0 alpha=1.00
+pid=2173 WINDOW_ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2173 KEY_WINDOW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+FOUND /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER>/Documents/TGUpdateFix-v1.log
+-rw-r--r-- 1 mobile mobile 5195 Dec 10 18:53 /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER>/Documents/TGUpdateFix-v1.log
+pid=1914 CTOR_STARTED_IOS12_BUILD
+pid=1914 VIEW_WINDOW_HOOK_READY
+pid=1914 ASDISPLAY_WINDOW_HOOK_READY
+pid=1914 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=1914 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=1914 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=1914 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=1914 UPDATE_DISMISS_PROXY_CALLED
+pid=1914 UPDATE_VIEW_DETACHED
+pid=1914 SCAN_STATUS attempt=10 views=2630 matched=1 dismissed=1
+pid=1914 SCAN_STATUS attempt=30 views=12392 matched=1 dismissed=1
+pid=1918 CTOR_STARTED_IOS12_BUILD
+pid=1918 VIEW_WINDOW_HOOK_READY
+pid=1918 ASDISPLAY_WINDOW_HOOK_READY
+pid=1918 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=1920 CTOR_STARTED_IOS12_BUILD
+pid=1920 VIEW_WINDOW_HOOK_READY
+pid=1920 ASDISPLAY_WINDOW_HOOK_READY
+pid=1920 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=1920 SCAN_STATUS attempt=10 views=2789 matched=0 dismissed=0
+pid=1920 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=1920 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=1920 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=1920 UPDATE_DISMISS_PROXY_CALLED
+pid=1920 UPDATE_VIEW_DETACHED
+pid=1920 SCAN_STATUS attempt=30 views=14109 matched=1 dismissed=1
+pid=1924 CTOR_STARTED_IOS12_BUILD
+pid=1924 VIEW_WINDOW_HOOK_READY
+pid=1924 ASDISPLAY_WINDOW_HOOK_READY
+pid=1924 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=1924 SCAN_STATUS attempt=10 views=2782 matched=0 dismissed=0
+pid=1924 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=1924 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=1924 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=1924 UPDATE_DISMISS_PROXY_CALLED
+pid=1924 UPDATE_VIEW_DETACHED
+pid=1924 SCAN_STATUS attempt=30 views=13691 matched=1 dismissed=1
+pid=1969 CTOR_STARTED_IOS12_BUILD
+pid=1969 VIEW_WINDOW_HOOK_READY
+pid=1969 ASDISPLAY_WINDOW_HOOK_READY
+pid=1969 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=1969 SCAN_STATUS attempt=10 views=2680 matched=0 dismissed=0
+pid=1969 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=1969 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=1969 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=1969 UPDATE_DISMISS_PROXY_CALLED
+pid=1969 UPDATE_VIEW_DETACHED
+pid=1969 SCAN_STATUS attempt=30 views=12663 matched=1 dismissed=1
+pid=1970 CTOR_STARTED_IOS12_BUILD
+pid=1970 VIEW_WINDOW_HOOK_READY
+pid=1970 ASDISPLAY_WINDOW_HOOK_READY
+pid=1970 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=1970 SCAN_STATUS attempt=10 views=3143 matched=0 dismissed=0
+pid=1970 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=1970 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=1970 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=1970 UPDATE_DISMISS_PROXY_CALLED
+pid=1970 UPDATE_VIEW_DETACHED
+pid=1970 SCAN_STATUS attempt=30 views=11694 matched=1 dismissed=1
+pid=2036 CTOR_STARTED_IOS12_BUILD
+pid=2036 VIEW_WINDOW_HOOK_READY
+pid=2036 ASDISPLAY_WINDOW_HOOK_READY
+pid=2036 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=2036 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2036 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=2036 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=2036 UPDATE_DISMISS_PROXY_CALLED
+pid=2036 UPDATE_VIEW_DETACHED
+pid=2036 SCAN_STATUS attempt=10 views=2644 matched=1 dismissed=1
+pid=2036 SCAN_STATUS attempt=30 views=12636 matched=1 dismissed=1
+pid=2039 CTOR_STARTED_IOS12_BUILD
+pid=2039 VIEW_WINDOW_HOOK_READY
+pid=2039 ASDISPLAY_WINDOW_HOOK_READY
+pid=2039 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=2039 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2039 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=2039 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=2039 UPDATE_DISMISS_PROXY_CALLED
+pid=2039 UPDATE_VIEW_DETACHED
+pid=2039 SCAN_STATUS attempt=10 views=2626 matched=1 dismissed=1
+pid=2039 SCAN_STATUS attempt=30 views=12845 matched=1 dismissed=1
+pid=2050 CTOR_STARTED_IOS12_BUILD
+pid=2050 VIEW_WINDOW_HOOK_READY
+pid=2050 ASDISPLAY_WINDOW_HOOK_READY
+pid=2050 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=2050 SCAN_STATUS attempt=10 views=2626 matched=0 dismissed=0
+pid=2050 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2050 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=2050 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=2050 UPDATE_DISMISS_PROXY_CALLED
+pid=2050 UPDATE_VIEW_DETACHED
+pid=2050 SCAN_STATUS attempt=30 views=12891 matched=1 dismissed=1
+pid=2116 CTOR_STARTED_IOS12_BUILD
+pid=2116 VIEW_WINDOW_HOOK_READY
+pid=2116 ASDISPLAY_WINDOW_HOOK_READY
+pid=2116 SCAN_STATUS attempt=1 views=0 matched=0 dismissed=0
+pid=2116 SCAN_STATUS attempt=10 views=2645 matched=0 dismissed=0
+pid=2116 MATCHED_UPDATE_INFO_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2116 UPDATE_NODE_OWNER ItemListUI.ItemListController
+pid=2116 UPDATE_PRESENTING_CONTROLLER UIViewControllerPresentingProxy
+pid=2116 UPDATE_DISMISS_PROXY_CALLED
+pid=2116 UPDATE_VIEW_DETACHED
+pid=2116 SCAN_STATUS attempt=30 views=11591 matched=1 dismissed=1
+FOUND /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER>/Documents/AntiTGUpdate.log
+-rw-r--r-- 1 mobile mobile 2322 Dec 10 19:35 /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER>/Documents/AntiTGUpdate.log
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+ctor: start
+ctor: global mode (class not found)
+[init] view hooks installed
+ctor: end
+--- loose logs
+ls: cannot access '/var/mobile/Documents/*.log': No such file or directory
+-rw-rw-rw- 1 mobile mobile 24 Dec 10 17:57 /var/mobile/Library/Logs/TGUpdateFix-v1.log
+--- sonarctl help
+usage: sonarctl -[i:ursetdo:f:kch]
+   -i, --inject-dylib <pid/name> <dylib-path>
+   -u, --userspace-reboot
+   -r, --respring
+   -s, --enter-safemode
+   -e, --exit-safemode
+   -t, --enable-tweaks
+   -d, --disable-tweaks
+   -f, --set-feature <feature>=0/1
+   -k, --kickstart
+   -c, --clear-cache
+   -h, --help
+--- ISOLATED CONSTRUCTOR TEST (target: our own throwaway sleep)
+PROBE=/usr/lib/TweakInject/TelegramUIProbe.dylib
+SLEEP_BIN=/bin/sleep
+SLEEP_PID=2237
+--- sonarctl injection output
+sonarctl_rc=0
+--- sleep mappings after injection
+--- ctor evidence files
+FOUND /var/mobile/Documents/UIProbe.log
+-rw-r--r-- 1 root mobile 36 Dec 10 19:47 /var/mobile/Documents/UIProbe.log
+pid=2237 CTOR_PROBE /var/root NYYYY
+FOUND /private/var/tmp/UIProbe.log
+-rw-r--r-- 1 root wheel 36 Dec 10 19:47 /private/var/tmp/UIProbe.log
+pid=2237 CTOR_PROBE /var/root NYYYY
+FOUND /var/mobile/Library/Logs/UIProbe.log
+-rw-r--r-- 1 root _analyticsusers 36 Dec 10 19:47 /var/mobile/Library/Logs/UIProbe.log
+pid=2237 CTOR_PROBE /var/root NYYYY
+=== TGDIAG done Thu Dec 10 19:47:09 CST 2026 ===

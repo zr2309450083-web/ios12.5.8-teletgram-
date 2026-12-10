@@ -1,0 +1,10 @@
+--- !tapi-tbd
+tbd-version: 4
+targets: [ arm64-ios ]
+install-name: '/usr/lib/libobjc.A.dylib'
+current-version: 228
+compatibility-version: 1
+exports:
+  - targets: [ arm64-ios ]
+    symbols: [ _objc_getClass, _object_getClass, _class_getName, _class_getSuperclass, _class_getInstanceMethod, _class_addMethod, _class_replaceMethod, _method_getImplementation, _method_getTypeEncoding, _method_setImplementation, _sel_registerName, _objc_msgSend ]
+...

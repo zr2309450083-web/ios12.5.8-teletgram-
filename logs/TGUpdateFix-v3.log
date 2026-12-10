@@ -1,0 +1,89 @@
+pid=2290 CTOR_WITNESS /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2290 STATE t14 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2290 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2290 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2290 CHECK_DONE t14
+pid=2290 STATE t22 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2290 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2290 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2290 CHECK_DONE t22
+pid=2290 STATE t40 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2290 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2290 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2290 VIEW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0428WindowRootViewControllerView d=0 ui=1 hid=0 alpha=1.00 subs=4
+pid=2290 VIEW _TtCC7DisplayP33_5F603DA32A8C2EA3EDBE5318F6B34AD624NavigationControllerNode4View d=1 ui=1 hid=0 alpha=1.00 subs=4
+pid=2290 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2290 VIEW Display.UITracingLayerView d=3 ui=1 hid=0 alpha=1.00 subs=4
+pid=2290 VIEW Display.ScrollToTopView d=2 ui=1 hid=0 alpha=1.00 subs=2
+pid=2290 VIEW UIImageView d=3 ui=0 hid=0 alpha=0.00 subs=0
+pid=2290 VIEW UIImageView d=3 ui=0 hid=0 alpha=0.00 subs=0
+pid=2290 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=0
+pid=2290 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=0
+pid=2290 VIEW _TtC10TelegramUIP33_E6EA1AB6793F3683F296DABB9CEB646930OverlayMediaControllerNodeView d=1 ui=1 hid=0 alpha=1.00 subs=1
+pid=2290 VIEW _TtC7DisplayP33_727214CFEDD8C943515F3C8324EA6D8E13StatusBarView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2290 VIEW _ASDisplayView d=3 ui=0 hid=0 alpha=1.00 subs=0
+pid=2290 VIEW _TtC10TelegramUIP33_66F1FE3F4B75AE4F582AD5BC5BE78CB039NotificationContainerControllerNodeView d=1 ui=1 hid=0 alpha=1.00 subs=1
+pid=2290 VIEW _TtC7DisplayP33_727214CFEDD8C943515F3C8324EA6D8E13StatusBarView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2290 VIEW _ASDisplayView d=3 ui=0 hid=0 alpha=1.00 subs=0
+pid=2290 VIEW UIImageView d=1 ui=0 hid=1 alpha=1.00 subs=0
+pid=2290 CHECK_DONE t40
+pid=2330 CTOR_WITNESS /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2330 STATE t14 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2330 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2330 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2330 CHECK_DONE t14
+pid=2330 STATE t22 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2330 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2330 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2330 CHECK_DONE t22
+pid=2330 STATE t40 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2330 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2330 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2330 VIEW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0428WindowRootViewControllerView d=0 ui=1 hid=0 alpha=1.00 subs=4
+pid=2330 VIEW _TtCC7DisplayP33_5F603DA32A8C2EA3EDBE5318F6B34AD624NavigationControllerNode4View d=1 ui=1 hid=0 alpha=1.00 subs=4
+pid=2330 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2330 VIEW Display.UITracingLayerView d=3 ui=1 hid=0 alpha=1.00 subs=4
+pid=2330 VIEW Display.ScrollToTopView d=2 ui=1 hid=0 alpha=1.00 subs=2
+pid=2330 VIEW UIImageView d=3 ui=0 hid=0 alpha=0.00 subs=0
+pid=2330 VIEW UIImageView d=3 ui=0 hid=0 alpha=0.00 subs=0
+pid=2330 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=0
+pid=2330 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=0
+pid=2330 VIEW _TtC10TelegramUIP33_E6EA1AB6793F3683F296DABB9CEB646930OverlayMediaControllerNodeView d=1 ui=1 hid=0 alpha=1.00 subs=1
+pid=2330 VIEW _TtC7DisplayP33_727214CFEDD8C943515F3C8324EA6D8E13StatusBarView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2330 VIEW _ASDisplayView d=3 ui=0 hid=0 alpha=1.00 subs=0
+pid=2330 VIEW _TtC10TelegramUIP33_66F1FE3F4B75AE4F582AD5BC5BE78CB039NotificationContainerControllerNodeView d=1 ui=1 hid=0 alpha=1.00 subs=1
+pid=2330 VIEW _TtC7DisplayP33_727214CFEDD8C943515F3C8324EA6D8E13StatusBarView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2330 VIEW _ASDisplayView d=3 ui=0 hid=0 alpha=1.00 subs=0
+pid=2330 VIEW UIImageView d=1 ui=0 hid=1 alpha=1.00 subs=0
+pid=2330 CHECK_DONE t40
+pid=2341 CTOR_WITNESS /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2344 CTOR_WITNESS /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2345 CTOR_WITNESS /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2345 STATE t14 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2345 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2345 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2345 CHECK_DONE t14
+pid=2345 STATE t22 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2345 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2345 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2345 CHECK_DONE t22
+pid=2345 STATE t40 win=1 ign=-1 key=_TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow
+pid=2345 WIN _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0412NativeWindow ui=1 hid=0 alpha=1.00
+pid=2345 ROOT _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0424WindowRootViewController
+pid=2345 VIEW _TtC7DisplayP33_83BFFE1175986BF91B85BE8424379B0428WindowRootViewControllerView d=0 ui=1 hid=0 alpha=1.00 subs=4
+pid=2345 VIEW _TtCC7DisplayP33_5F603DA32A8C2EA3EDBE5318F6B34AD624NavigationControllerNode4View d=1 ui=1 hid=0 alpha=1.00 subs=4
+pid=2345 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2345 VIEW _TtC10TelegramUIP33_D4A063B8FF03D17A0B86168018A6E0B422ChatControllerNodeView d=3 ui=1 hid=0 alpha=1.00 subs=2
+pid=2345 VIEW Display.ScrollToTopView d=2 ui=1 hid=0 alpha=1.00 subs=2
+pid=2345 VIEW UIImageView d=3 ui=0 hid=0 alpha=0.00 subs=0
+pid=2345 VIEW UIImageView d=3 ui=0 hid=0 alpha=0.00 subs=0
+pid=2345 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=0
+pid=2345 VIEW _ASDisplayView d=2 ui=1 hid=0 alpha=1.00 subs=0
+pid=2345 VIEW _TtC10TelegramUIP33_E6EA1AB6793F3683F296DABB9CEB646930OverlayMediaControllerNodeView d=1 ui=1 hid=0 alpha=1.00 subs=1
+pid=2345 VIEW _TtC7DisplayP33_727214CFEDD8C943515F3C8324EA6D8E13StatusBarView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2345 VIEW _ASDisplayView d=3 ui=0 hid=0 alpha=1.00 subs=0
+pid=2345 VIEW _TtC10TelegramUIP33_66F1FE3F4B75AE4F582AD5BC5BE78CB039NotificationContainerControllerNodeView d=1 ui=1 hid=0 alpha=1.00 subs=1
+pid=2345 VIEW _TtC7DisplayP33_727214CFEDD8C943515F3C8324EA6D8E13StatusBarView d=2 ui=1 hid=0 alpha=1.00 subs=1
+pid=2345 VIEW _ASDisplayView d=3 ui=0 hid=0 alpha=1.00 subs=0
+pid=2345 VIEW UIImageView d=1 ui=0 hid=1 alpha=1.00 subs=0
+pid=2345 CHECK_DONE t40

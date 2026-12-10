@@ -1,0 +1,22 @@
+# 构建工具与中间产物（不入库）
+compiler/
+.tools/
+__pycache__/
+*.py[cod]
+sonar-inspect/
+crashreports/
+device-backup/
+device-dpkg-status.txt
+
+# 压缩包 / 依赖包 / 临时二进制
+*.zip
+*.7z
+*.whl
+*.bin
+*.dpkg-new
+repair.json
+
+# 系统杂物
+.DS_Store
+Thumbs.db
+desktop.ini

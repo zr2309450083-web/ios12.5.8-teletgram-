@@ -1,0 +1,52 @@
+pid=2278 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2278 SCAN tick
+pid=2278 MATCHED_UPDATE_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2278 NODE_OWNER ItemListUI.ItemListController
+pid=2278 PRESENTING UIViewControllerPresentingProxy
+pid=2278 PROXY_DISMISS_CALLED
+pid=2278 VIEW_DETACHED
+pid=2278 SCAN tick
+pid=2282 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2282 SCAN tick
+pid=2282 MATCHED_UPDATE_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2282 SCAN tick
+pid=2282 NODE_OWNER ItemListUI.ItemListController
+pid=2282 PRESENTING UIViewControllerPresentingProxy
+pid=2282 PROXY_DISMISS_CALLED
+pid=2282 VIEW_DETACHED
+pid=2286 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2286 SCAN tick
+pid=2286 MATCHED_UPDATE_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2286 NODE_OWNER ItemListUI.ItemListController
+pid=2286 PRESENTING UIViewControllerPresentingProxy
+pid=2286 PROXY_DISMISS_CALLED
+pid=2286 VIEW_DETACHED
+pid=2286 SCAN tick
+pid=2290 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2290 SCAN tick
+pid=2290 MATCHED_UPDATE_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2290 NODE_OWNER ItemListUI.ItemListController
+pid=2290 PRESENTING UIViewControllerPresentingProxy
+pid=2290 PROXY_DISMISS_CALLED
+pid=2290 VIEW_DETACHED
+pid=2290 SCAN tick
+pid=2330 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2330 SCAN tick
+pid=2330 MATCHED_UPDATE_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2330 SCAN tick
+pid=2330 NODE_OWNER ItemListUI.ItemListController
+pid=2330 PRESENTING UIViewControllerPresentingProxy
+pid=2330 PROXY_DISMISS_CALLED
+pid=2330 VIEW_DETACHED
+pid=2341 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2341 SCAN tick
+pid=2344 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2344 SCAN tick
+pid=2345 CTOR_R4_NO_SWIZZLE /private/var/mobile/Containers/Data/Application/<TELEGRAM_DATA_CONTAINER> log=ok
+pid=2345 SCAN tick
+pid=2345 MATCHED_UPDATE_NODE TelegramUpdateUI.UpdateInfoItemNode
+pid=2345 NODE_OWNER ItemListUI.ItemListController
+pid=2345 PRESENTING UIViewControllerPresentingProxy
+pid=2345 PROXY_DISMISS_CALLED
+pid=2345 VIEW_DETACHED
+pid=2345 SCAN tick
